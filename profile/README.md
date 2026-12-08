@@ -1,7 +1,6 @@
 <div align="center">
 
 <img src="https://qaechi.github.io/assets/brand/qaechi-avatar-256.png" alt="qaechi logo" width="96">
-
 # qaechi
 
 **Open-source, evidence-first document extraction.**
